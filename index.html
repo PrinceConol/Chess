@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Chess</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%2032%2032%22%3E%3Crect%20width=%2232%22%20height=%2232%22%20rx=%227%22%20fill=%22%2326343a%22/%3E%3Ccircle%20cx=%2216%22%20cy=%229.5%22%20r=%224%22%20fill=%22%23f2b134%22/%3E%3Cpath%20d=%22M13%2014h6l-.8%202.2c2.4%201.6%203.9%204.4%204.3%207.8h-12c.4-3.4%201.9-6.2%204.3-7.8z%22%20fill=%22%23f2b134%22/%3E%3Crect%20x=%228%22%20y=%2224%22%20width=%2216%22%20height=%223.2%22%20rx=%221.6%22%20fill=%22%23f2b134%22/%3E%3C/svg%3E">
 <style>
 :root{--bg:#1d272c;--panel:#26343a;--ink:#e9efee;--muted:#9bb0b0;--light:#dfe7e4;--dark:#5f8a86;--accent:#f2b134;--s:min(92vw,62vh,560px)}
 *{box-sizing:border-box}
@@ -26,7 +27,7 @@ main{display:flex;flex-wrap:wrap;gap:24px;justify-content:center;align-items:fle
 .clk b{font-size:1.4rem;font-variant-numeric:tabular-nums;background:var(--panel);padding:2px 12px;border-radius:4px}
 .clk.run b{background:var(--accent);color:#1d272c}.clk.low b{color:#ff8a80}.clk.run.low b{color:#8b1a1a}
 aside{width:min(92vw,280px);background:var(--panel);border-radius:6px;padding:18px}
-h1{font-size:1.5rem;margin:0 0 4px}
+h1{font-size:1.5rem;margin:0 0 8px;display:flex;align-items:center;gap:10px}.logo{display:flex}
 #status{margin:0 0 6px;color:var(--accent);min-height:2.6em}
 #info{margin:0 0 12px;color:var(--muted);font-size:.9rem}
 .row{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}
@@ -57,7 +58,7 @@ small{color:var(--muted)}
     <div class="clk" id="botBar"><span id="botName"></span><b id="botT"></b></div>
   </section>
   <aside>
-    <h1>Chess</h1>
+    <h1><span class="logo" aria-hidden="true"><svg width="36" height="36" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><rect width="32" height="32" rx="7" fill="#26343a"/><circle cx="16" cy="9.5" r="4" fill="#f2b134"/><path d="M13 14h6l-.8 2.2c2.4 1.6 3.9 4.4 4.3 7.8h-12c.4-3.4 1.9-6.2 4.3-7.8z" fill="#f2b134"/><rect x="8" y="24" width="16" height="3.2" rx="1.6" fill="#f2b134"/></svg></span>Chess</h1>
     <p id="status" aria-live="polite"></p>
     <p id="info"></p>
     <div class="row">
